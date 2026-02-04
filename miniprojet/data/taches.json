@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "titre": "Analyse du projet",
+        "description": "Comprendre les besoins du mini projet PHP",
+        "priorite": "haute",
+        "statut": "termin\u00e9e",
+        "date_creation": "2026-01-25",
+        "date_limite": "2026-01-28",
+        "responsable": "AISSATOU BALDE"
+    },
+    {
+        "id": 2,
+        "titre": "Cr\u00e9ation du formulaire",
+        "description": "Cr\u00e9er le formulaire d\u2019ajout des t\u00e2ches",
+        "priorite": "moyenne",
+        "statut": "en cours",
+        "date_creation": "2026-01-29",
+        "date_limite": "2026-02-02",
+        "responsable": "Awa DIEME"
+    },
+    {
+        "id": 3,
+        "titre": "Gestion du fichier JSON",
+        "description": "Lire et \u00e9crire les t\u00e2ches dans le fichier JSON",
+        "priorite": "haute",
+        "statut": "\u00e0 faire",
+        "date_creation": "2026-02-01",
+        "date_limite": "2026-02-03",
+        "responsable": "Awa DIEME"
+    },
+    {
+        "id": 4,
+        "titre": "Affichage des t\u00e2ches",
+        "description": "Afficher les t\u00e2ches dans un tableau avec couleurs",
+        "priorite": "basse",
+        "statut": "\u00e0 faire",
+        "date_creation": "2026-01-20",
+        "date_limite": "2026-01-25",
+        "responsable": "Awa DIEME"
+    }
+]
